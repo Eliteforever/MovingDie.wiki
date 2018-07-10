@@ -8,10 +8,16 @@ _Please bare with me while I'm doing the dumbest things..._
 **A hopefully suitable summary of this project:**
 Imagine an almost realistic die inside your mobile phone. As you move the phone around you can give it a big swirl so the die might or might not move in realtime in 3d accordingly of current real physics known to mankind.
 Basicly a moving die... in a box.
-The box will be the outline of the screen, the depth will go inwards.
-I'm hoping that I can fake some 3d-ness with some light effects, maybe like only light will shine from the die, so if you hold the phone beneath in front of you, it maybe looks funky, who knows?
+The outline of the box where the die fits in will be aligned to the outline of the screen.
+The depth of this box is "inwards" in the phone, like 3d.
+Yes I know a screen is 2d, that's the 
+hoping that I can fake some 3d-ness with some light effects, maybe like light that goes outside the die, but only to a small radius; If you hold the phone beneath and in front of you, it maybe looks a bit funky, but could be better than nothing, who knows?
+Maybe I can warp the walls accordingly to the rotation of the phone, nooo idea how to implement that yet.
+Very maybe use the camera to assist? An AI could also maybe detect with the camera what the nearest person's 3D angle is relatively to the mobile? Which could warp the inner vectors of the walls in like the mirror offset of the angle.
 
-The biggest reason to why I make this project is to learn as much in the meanwhile, which will always be worthwhile.
+First things first, the foundation.
+
+The biggest reason to why I make this project is to learn as much in the meanwhile, which will always be worthwhile. I'll keep updating this page as it suits fit.
 
 
 
