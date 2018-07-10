@@ -12,16 +12,20 @@ _Please bare with me while I'm doing the dumbest things..._
 
 1. [Origin of Project](#)
 2. [Github](#)
-3. [C++>](#)
-4. [Ubuntu>](#)
-5. [OpenGL>](#)
-6. [Bullet>](#)
-7. [Android>](#)
-8. [Current>](#)
+3. [C++](#)
+4. [Ubuntu](#)
+5. [OpenGL](#)
+6. [Bullet](#)
+7. [Android](#)
+8. [Current](#)
 
 
 This, as you see, is the most abstract index of the MovingDie project.
 Currently, I am creating the foundation of this project to the current date, which is 10th of July in the year of 2018.
+
+
+
+
 
 Most of the programming libraries, frameworks, IDEs or other software are relatively new to me.
 Before this project, I had no real knowledge about Bullet or making Android apps.
