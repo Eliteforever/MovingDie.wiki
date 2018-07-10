@@ -31,7 +31,7 @@ Before this project, I had no real knowledge about Bullet or making Android apps
 
 Currently, some of the bottom links (or in it's entirety, if you're early) are disabled.
 Either because they are not ready yet, or it's broken.
-I'll try either of them both.
+I'll try to fix either of them both.
 
 
 
