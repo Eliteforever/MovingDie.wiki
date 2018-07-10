@@ -5,7 +5,14 @@ Keep yourself up to date on various new statuses of the project, like: Challenge
 
 _Please bare with me while I'm doing the dumbest things..._
 
-***
+**A hopefully suitable summary of this project:**
+Imagine an almost realistic die inside your mobile phone. As you move the phone around you can give it a big swirl so the die might or might not move in realtime in 3d accordingly of current real physics known to mankind.
+Basicly a moving die... in a box.
+The box will be the outline of the screen, the depth will go inwards.
+I'm hoping that I can fake some 3d-ness with some light effects, maybe like only light will shine from the die, so if you hold the phone beneath in front of you, it maybe looks funky, who knows?
+
+The biggest reason to why I make this project is to learn as much in the meanwhile, which will always be worthwhile.
+
 
 
 
