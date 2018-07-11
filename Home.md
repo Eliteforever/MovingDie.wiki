@@ -10,7 +10,7 @@ Imagine an almost realistic die inside your mobile phone. As you move the phone 
 Basicly a moving die... in a box.
 The outline of the box where the die fits in will be aligned to the outline of the screen.
 The depth of this box is "inwards" in the phone, like 3d.
-Yes I know a screen is 2d, that's going to be the real challenge I guess. I', hoping that I can fake some 3d-ness with some light effects, maybe like light that goes outside the die, but only to a small radius; If you hold the phone beneath and in front of you, it maybe looks a bit funky, but could be better than nothing, who knows?
+Yes I know a screen is 2d, that's going to be the real challenge I guess. I'm hoping that I can fake some 3d-ness with some light effects, maybe like light that goes outside the die, but only to a small radius; If you hold the phone beneath and in front of you, it maybe looks a bit funky, but could be better than nothing, who knows?
 Maybe I can warp the walls accordingly to the rotation of the phone, nooo idea how to implement that yet.
 Very maybe use the camera to assist? An AI could also maybe detect with the camera what the nearest person's 3D angle is relatively to the mobile? Which could warp the inner vectors of the walls in like the mirror offset of the angle.
 
