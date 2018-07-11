@@ -23,13 +23,12 @@ The biggest reason to why I make this project is to learn as much in the meanwhi
 
 
 1. [Origin of Project](https://github.com/Eliteforever/MovingDie/wiki/Origin-of-Project)
-2. [Github](#)
-3. [C++](#)
-4. [Ubuntu](#)
-5. [OpenGL](#)
-6. [Bullet](#)
-7. [Android](#)
-8. [Current](#)
+2. [C++](#)
+3. [Ubuntu](#)
+4. [OpenGL](#)
+5. [Bullet](#)
+6. [Android](#)
+7. [Current](#)
 
 
 This, as you see, is the most abstract index of the MovingDie project.
