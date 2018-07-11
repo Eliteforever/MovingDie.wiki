@@ -22,7 +22,7 @@ The biggest reason to why I make this project is to learn as much in the meanwhi
 
 
 
-1. [Origin of Project](#)
+1. [Origin of Project](https://github.com/Eliteforever/MovingDie/wiki/Origin-of-Project)
 2. [Github](#)
 3. [C++](#)
 4. [Ubuntu](#)
